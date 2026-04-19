@@ -1,0 +1,1129 @@
+======================================================================
+           WALEXD SELFBOT — COMPLETE COMMAND REFERENCE
+======================================================================
+  Prefix: $   (change in .env)
+  Total Commands: 214
+======================================================================
+
+----------------------------------------------------------------------
+  👤  ACCOUNT
+----------------------------------------------------------------------
+  Command   : $acceptfriends
+  What it does: Accept all pending friend requests.
+  Aliases   : $acceptall, $acceptfrs
+  Usage     : $acceptfriends
+
+  Command   : $adminservers
+  What it does: List all servers where you have Administrator or powerful permissions.
+  Aliases   : $myadmin, $adminlist
+  Usage     : $adminservers
+
+  Command   : $clearblocked
+  What it does: Unblock everyone on your block list.
+  Aliases   : $unblockall
+  Usage     : $clearblocked
+
+  Command   : $cyclenick
+  What it does: Cycle your nickname letter by letter.
+  Aliases   : $cyclename, $autonick
+  Usage     : $cyclenick
+
+  Command   : $delfriends
+  What it does: Remove all friends.
+  Aliases   : $removefriends, $unfriendall
+  Usage     : $delfriends
+
+  Command   : $ghost
+  What it does: Make your profile invisible (blank username + transparent avatar). Requires account password in .env.
+  Aliases   : $invisible, $ghostmode
+  Usage     : $ghost
+
+  Command   : $hypesquad
+  What it does: Change your HypeSquad house. Options: bravery, brilliance, balance, random.
+  Aliases   : $changehypesquad, $house
+  Usage     : $hypesquad
+
+  Command   : $leavegc
+  What it does: Leave the current group chat.
+  Aliases   : $gcleave, $leavegroupchat
+  Usage     : $leavegc
+
+  Command   : $leavegroups
+  What it does: Leave all group chats you are in.
+  Aliases   : $leaveallgroups, $groupleave
+  Usage     : $leavegroups
+
+  Command   : $mee6
+  What it does: Auto-send random messages every 60s to gain MEE6 XP. Usage: mee6 on/off
+  Aliases   : $automee6, $autolevel
+  Usage     : $mee6
+
+  Command   : $pfpsteal
+  What it does: Steal another user
+  Aliases   : $stealpfp, $pfpget
+  Usage     : $pfpsteal
+
+  Command   : $readall
+  What it does: Mark all messages in all servers as read.
+  Aliases   : $read, $markread, $ack
+  Usage     : $readall
+
+  Command   : $setpfp
+  What it does: Set your avatar from a URL. Requires ACCOUNT_PASSWORD in .env.
+  Aliases   : $changepfp, $pfpset
+  Usage     : $setpfp
+
+  Command   : $stopcyclenick
+  What it does: Stop cycling your nickname.
+  Aliases   : $stopcyclename, $stopautonick, $cyclestop
+  Usage     : $stopcyclenick
+
+  Command   : $tokeninfo
+  What it does: Get info about any Discord token.
+  Aliases   : $tokinfo, $tdox, $tokencheck
+  Usage     : $tokeninfo
+
+
+----------------------------------------------------------------------
+  🤖  AI
+----------------------------------------------------------------------
+  Command   : $ai
+  What it does: Controls the AI auto-reply functionality.
+  Aliases   : $bot
+  Usage     : $ai
+
+
+----------------------------------------------------------------------
+  🛡️   ANTI-NUKE
+----------------------------------------------------------------------
+  Command   : $antinuke
+  What it does: Toggle anti-nuke protection. Auto-bans users who ban/kick/add bots.
+  Aliases   : $antiraid, $ar, $an
+  Usage     : $antinuke
+
+  Command   : $clearwhitelist
+  What it does: Clear the entire anti-nuke whitelist.
+  Aliases   : $clearwl, $wlclear
+  Usage     : $clearwhitelist
+
+  Command   : $unwhitelist
+  What it does: Remove a user from the anti-nuke whitelist.
+  Aliases   : $uwl
+  Usage     : $unwhitelist
+
+  Command   : $whitelist
+  What it does: Whitelist a user from anti-nuke detection.
+  Aliases   : $wl
+  Usage     : $whitelist
+
+  Command   : $whitelisted
+  What it does: Show all whitelisted users in this server.
+  Aliases   : $wld, $wlist
+  Usage     : $whitelisted
+
+
+----------------------------------------------------------------------
+  📌  BASIC
+----------------------------------------------------------------------
+  Command   : $avatar
+  What it does: Displays the avatar of a mentioned user or the author.
+  Aliases   : $av
+  Usage     : $avatar
+
+  Command   : $botstats
+  What it does: Displays detailed performance and client statistics.
+  Aliases   : $botstats, $info
+  Usage     : $botstats
+
+  Command   : $help
+  What it does: Displays a list of available commands, or info about a specific command.
+  Aliases   : $h, $commands
+  Usage     : $help
+
+  Command   : $math
+  What it does: Evaluates a mathematical expression.
+  Aliases   : $calculate, $calc
+  Usage     : $math
+
+  Command   : $addy
+  What it does: Displays your configured Litecoin (LTC) wallet address.
+  Aliases   : $ltc
+  Usage     : $addy
+
+  Command   : $nickname
+  What it does: Changes your own nickname in the current server.
+  Aliases   : $nick, $setnick
+  Usage     : $nickname
+
+  Command   : $ping
+  What it does: Checks the client and API latency.
+  Aliases   : $pong, $latency
+  Usage     : $ping
+
+  Command   : $qrcode
+  What it does: Generates a QR code from text or a link.
+  Aliases   : $qr
+  Usage     : $qrcode
+
+  Command   : $servericon
+  What it does: Displays the current server\
+  Aliases   : $guildicon, $sicon
+  Usage     : $servericon
+
+  Command   : $serverinfo
+  What it does: Displays detailed information about the current server.
+  Aliases   : $sinfo, $guildinfo
+  Usage     : $serverinfo
+
+  Command   : $tracker
+  What it does: Tracks user activities.
+  Aliases   : $track
+  Usage     : $tracker
+
+  Command   : $translate
+  What it does: Translates text to a specified language.
+  Aliases   : $tr
+  Usage     : $translate
+
+  Command   : $userinfo
+  What it does: Displays detailed information about a user.
+  Aliases   : $whois, $ui
+  Usage     : $userinfo
+
+
+----------------------------------------------------------------------
+  🖨️   CLONE
+----------------------------------------------------------------------
+  Command   : $cloneemoji
+  What it does: Clones all emojis from a server. Uses a proven logic.
+  Aliases   : $copyemoji
+  Usage     : $cloneemoji
+
+  Command   : $cloneserver
+  What it does: Clones a server
+  Aliases   : $copyserver, $cs
+  Usage     : $cloneserver
+
+
+----------------------------------------------------------------------
+  🫂  EMOTES
+----------------------------------------------------------------------
+  Command   : $cuddle
+  What it does: Cuddle a user with a GIF.
+  Usage     : $cuddle
+
+  Command   : $feed
+  What it does: Feed a user with a GIF.
+  Usage     : $feed
+
+  Command   : $hug
+  What it does: Hug a user with a GIF.
+  Usage     : $hug
+
+  Command   : $kiss
+  What it does: Kiss a user with a GIF.
+  Usage     : $kiss
+
+  Command   : $pat
+  What it does: Pat a user with a GIF.
+  Usage     : $pat
+
+  Command   : $slap
+  What it does: Slap a user with a GIF.
+  Usage     : $slap
+
+  Command   : $smug
+  What it does: Smug at a user with a GIF.
+  Usage     : $smug
+
+  Command   : $tickle
+  What it does: Tickle a user with a GIF.
+  Usage     : $tickle
+
+
+----------------------------------------------------------------------
+  😂  FUN
+----------------------------------------------------------------------
+  Command   :  $8ball
+  What it does: Ask the magic 8ball a yes/no question.
+  Aliases   : $ask
+  Usage     : $8ball
+
+  Command   : $coinflip
+  What it does: Flips a coin.
+  Aliases   : $coin, $flip
+  Usage     : $coinflip
+
+  Command   : $dadjoke
+  What it does: Get a random dad joke.
+  Aliases   : $joke
+  Usage     : $dadjoke
+
+  Command   : $dice
+  What it does: Roll dice with custom sides and quantity.
+  Aliases   : $roll
+  Usage     : $dice
+
+  Command   : $gayrate
+  What it does: Rates how gay a user is.
+  Aliases   : $howgay
+  Usage     : $gayrate
+
+  Command   : $loverate
+  What it does: Rates the love compatibility between two users.
+  Aliases   : $ship, $love
+  Usage     : $loverate
+
+  Command   : $mock
+  What it does: MoCk SoMeOnE\
+  Usage     : $mock
+
+  Command   : $numberfact
+  What it does: Get a random fact about a number.
+  Aliases   : $numfact
+  Usage     : $numberfact
+
+  Command   : $textstats
+  What it does: Analyze text statistics and information
+  Aliases   : $stats, $wordcount
+  Usage     : $textstats
+
+
+----------------------------------------------------------------------
+  🎮  GAMES
+----------------------------------------------------------------------
+  Command   : $blackjack
+  What it does: Play a game of Blackjack against the dealer.
+  Aliases   : $bj, $21
+  Usage     : $blackjack
+
+  Command   : $guess
+  What it does: Guess a number between 1 and 100.
+  Usage     : $guess
+
+  Command   : $hangman
+  What it does: Play a game of Hangman.
+  Usage     : $hangman
+
+  Command   : $roulette
+  What it does: Play a game of Roulette.
+  Aliases   : $rl
+  Usage     : $roulette
+
+  Command   : $rps
+  What it does: Play Rock Paper Scissors against the bot.
+  Usage     : $rps
+
+  Command   : $slotmachine
+  What it does: Play a simple slot machine.
+  Aliases   : $slots
+  Usage     : $slotmachine
+
+
+----------------------------------------------------------------------
+  🖼️   IMAGE
+----------------------------------------------------------------------
+  Command   : $blur
+  What it does: Apply blur filter to an avatar.
+  Usage     : $blur
+
+  Command   : $blurpify
+  What it does: Blurpify an avatar to Discord blurple.
+  Aliases   : $blurp
+  Usage     : $blurpify
+
+  Command   : $communist
+  What it does: Apply communist filter to an avatar.
+  Usage     : $communist
+
+  Command   : $darksupreme
+  What it does: Make a dark Supreme logo.
+  Aliases   : $dsupreme
+  Usage     : $darksupreme
+
+  Command   : $fax
+  What it does: Generate a facts/fax image.
+  Aliases   : $facts
+  Usage     : $fax
+
+  Command   : $fry
+  What it does: Deep-fry an avatar.
+  Aliases   : $deepfry
+  Usage     : $fry
+
+  Command   : $gay
+  What it does: Apply gay filter to an avatar.
+  Usage     : $gay
+
+  Command   : $invert
+  What it does: Apply invert filter to an avatar.
+  Usage     : $invert
+
+  Command   : $jpegify
+  What it does: JPEG-compress an avatar into oblivion.
+  Aliases   : $jpeg
+  Usage     : $jpegify
+
+  Command   : $magik
+  What it does: Distort/magikify a user\
+  Aliases   : $distort
+  Usage     : $magik
+
+  Command   : $phcomment
+  What it does: Make a fake PornHub comment image.
+  Aliases   : $phc, $pornhubcomment
+  Usage     : $phcomment
+
+  Command   : $pixelate
+  What it does: Apply pixelate filter to an avatar.
+  Usage     : $pixelate
+
+  Command   : $pornhub
+  What it does: Make a PornHub-style logo.
+  Aliases   : $phlogo, $pornhublogo
+  Usage     : $pornhub
+
+  Command   : $snow
+  What it does: Apply snow filter to an avatar.
+  Usage     : $snow
+
+  Command   : $supreme
+  What it does: Make a Supreme logo.
+  Usage     : $supreme
+
+  Command   : $tweet
+  What it does: Generate a fake tweet image. Usage: tweet <username> <message>
+  Aliases   : $faketweetweet
+  Usage     : $tweet
+
+
+----------------------------------------------------------------------
+  📰  INFO
+----------------------------------------------------------------------
+  Command   : $apod
+  What it does: Gets the NASA Astronomy Picture of the Day.
+  Aliases   : $nasa, $space
+  Usage     : $apod
+
+  Command   : $crypto
+  What it does: Fetches information about a cryptocurrency.
+  Aliases   : $coin, $price
+  Usage     : $crypto
+
+  Command   : $dictionary
+  What it does: Looks up a word in the dictionary.
+  Aliases   : $dict, $define
+  Usage     : $dictionary
+
+  Command   : $etymology
+  What it does: Finds the origin of a word.
+  Aliases   : $origin
+  Usage     : $etymology
+
+  Command   : $exchange
+  What it does: Converts an amount from one currency to another.
+  Aliases   : $currency
+  Usage     : $exchange
+
+  Command   : $funfact
+  What it does: Displays a random fun fact.
+  Usage     : $funfact
+
+  Command   : $gitsearch
+  What it does: Searches GitHub for repositories.
+  Usage     : $gitsearch
+
+  Command   : $gituser
+  What it does: Retrieves information about a GitHub user.
+  Usage     : $gituser
+
+  Command   : $imdb
+  What it does: Search for a movie on IMDB.
+  Usage     : $imdb
+
+  Command   : $iplookup
+  What it does: Looks up information about an IP address.
+  Aliases   : $ip
+  Usage     : $iplookup
+
+  Command   : $quote
+  What it does: Gets a random inspirational quote.
+  Usage     : $quote
+
+  Command   : $timezone
+  What it does: Gets the current time for a specific timezone.
+  Aliases   : $tz
+  Usage     : $timezone
+
+  Command   : $urban
+  What it does: Looks up a term on Urban Dictionary.
+  Usage     : $urban
+
+  Command   : $weather
+  What it does: Gets weather information for a specified location.
+  Usage     : $weather
+
+  Command   : $worldtime
+  What it does: Gets the current time in different major cities.
+  Aliases   : $wtime
+  Usage     : $worldtime
+
+
+----------------------------------------------------------------------
+  ⚙️   MANAGEMENT
+----------------------------------------------------------------------
+  Command   : $analyze
+  What it does: Analyzes DMs or servers for detailed statistics.
+  Aliases   : $analisis
+  Usage     : $analyze
+
+  Command   : $autoreact
+  What it does: Automatically reacts to messages from specific users or with keywords.
+  Usage     : $autoreact
+
+  Command   : $backup
+  What it does: Exports the guild channels and roles to a JSON file.
+  Aliases   : $backup-channels
+  Usage     : $backup
+
+  Command   : $poll
+  What it does: Creates a simple poll with automated reactions.
+  Aliases   : $vote
+  Usage     : $poll
+
+  Command   : $restore
+  What it does: Restores channels and roles from a server backup file.
+  Aliases   : $loadbackup
+  Usage     : $restore
+
+  Command   : $roles
+  What it does: Analyze role distribution and permission usage in the server.
+  Aliases   : $roleinfo
+  Usage     : $roles
+
+  Command   : $security
+  What it does: Performs a comprehensive security assessment of the server.
+  Aliases   : $audit
+  Usage     : $security
+
+
+----------------------------------------------------------------------
+  🔧  MISC
+----------------------------------------------------------------------
+  Command   : $banner
+  What it does: Show the server banner.
+  Aliases   : $serverbanner, $guildbanner
+  Usage     : $banner
+
+  Command   : $bots
+  What it does: List all bots in the server.
+  Aliases   : $listbots, $botlist
+  Usage     : $bots
+
+  Command   : $copycat
+  What it does: Copy everything a user says.
+  Aliases   : $copycatuser, $copyuser, $mimic
+  Usage     : $copycat
+
+  Command   : $dick
+  What it does: Generate a random dick size for a user.
+  Aliases   : $dong, $penis, $dicksize
+  Usage     : $dick
+
+  Command   : $fakename
+  What it does: Generate a fake name by combining two members names.
+  Aliases   : $genname, $randomname
+  Usage     : $fakename
+
+  Command   : $faketoken
+  What it does: Generate a fake-looking Discord token for a user.
+  Aliases   : $gentoken, $fakedtoken
+  Usage     : $faketoken
+
+  Command   : $geoip
+  What it does: Look up the geographical location of an IP address.
+  Aliases   : $iplocation, $geolocate, $ip2loc
+  Usage     : $geoip
+
+  Command   : $getroles
+  What it does: List all roles in the server.
+  Aliases   : $roles, $listroles, $rolelist
+  Usage     : $getroles
+
+  Command   : $hack
+  What it does: Fake-hack a user with an animated message.
+  Aliases   : $fakehack, $hacked
+  Usage     : $hack
+
+  Command   : $hastebin
+  What it does: Post text to Hastebin and return the link.
+  Aliases   : $haste, $paste
+  Usage     : $hastebin
+
+  Command   : $pingweb
+  What it does: Check if a website is up.
+  Aliases   : $checkweb, $websitecheck, $isup
+  Usage     : $pingweb
+
+  Command   : $revav
+  What it does: Reverse image search a user
+  Aliases   : $reversesearch, $anticatfish, $catfish
+  Usage     : $revav
+
+  Command   : $stopcopycat
+  What it does: Stop copying a user.
+  Aliases   : $stopcopy, $stopcopyuser
+  Usage     : $stopcopycat
+
+  Command   : $topic
+  What it does: Send a random conversation starter topic.
+  Aliases   : $conversationstarter, $convo
+  Usage     : $topic
+
+  Command   : $wyr
+  What it does: Get a random Would You Rather question.
+  Aliases   : $wouldyourather, $wyrq
+  Usage     : $wyr
+
+  Command   : $youtube
+  What it does: Search YouTube and return the first result.
+  Aliases   : $yt, $ytsearch
+  Usage     : $youtube
+
+
+----------------------------------------------------------------------
+  🔨  MODERATOR
+----------------------------------------------------------------------
+  Command   : $backup
+  What it does: Manages server backups. Requires administrator permissions.
+  Aliases   : $serverbackup
+  Usage     : $backup
+
+  Command   : $ban
+  What it does: Bans a member from the current server.
+  Usage     : $ban
+
+  Command   : $kick
+  What it does: Kicks a member from the current server.
+  Usage     : $kick
+
+  Command   : $purge
+  What it does: Deletes a specified number of your own messages in the current channel.
+  Aliases   : $clear
+  Usage     : $purge
+
+
+----------------------------------------------------------------------
+  🔞  NSFW
+----------------------------------------------------------------------
+  Command   : $anal
+  What it does: Fetch a random anal image.
+  Usage     : $anal
+
+  Command   : $blowjob
+  What it does: Fetch a random blowjob image.
+  Usage     : $blowjob
+
+  Command   : $boobs
+  What it does: Fetch a random boobs image.
+  Usage     : $boobs
+
+  Command   : $cumslut
+  What it does: Fetch a random cumslut image.
+  Usage     : $cumslut
+
+  Command   : $erofeet
+  What it does: Fetch a random erofeet image.
+  Usage     : $erofeet
+
+  Command   : $feet
+  What it does: Fetch a random feet image.
+  Usage     : $feet
+
+  Command   : $hentai
+  What it does: Fetch a random hentai image.
+  Usage     : $hentai
+
+  Command   : $lesbian
+  What it does: Fetch a random lesbian image.
+  Usage     : $lesbian
+
+  Command   : $neko
+  What it does: Fetch a random neko image.
+  Usage     : $neko
+
+  Command   : $pussy
+  What it does: Fetch a random pussy image.
+  Usage     : $pussy
+
+  Command   : $tits
+  What it does: Fetch a random tits image.
+  Usage     : $tits
+
+  Command   : $waifu
+  What it does: Fetch a random waifu image.
+  Usage     : $waifu
+
+
+----------------------------------------------------------------------
+  💣  NUKE
+----------------------------------------------------------------------
+  Command   : $delchannels
+  What it does: Delete all channels in the server.
+  Aliases   : $deletechannels, $nukechannels
+  Usage     : $delchannels
+
+  Command   : $delroles
+  What it does: Delete all roles in the server.
+  Aliases   : $deleteroles, $nukeroles
+  Usage     : $delroles
+
+  Command   : $dynoban
+  What it does: Mass ban using Dyno bot commands (?ban) one member at a time.
+  Aliases   : $dyno
+  Usage     : $dynoban
+
+  Command   : $giveadmin
+  What it does: Give yourself all admin roles in the server.
+  Aliases   : $givemeadmin, $adminroles
+  Usage     : $giveadmin
+
+  Command   : $massban
+  What it does: Ban everyone in the server.
+  Aliases   : $banall, $banwave
+  Usage     : $massban
+
+  Command   : $masskick
+  What it does: Kick everyone in the server.
+  Aliases   : $kickall, $kickwave
+  Usage     : $masskick
+
+  Command   : $massunban
+  What it does: Unban everyone in the server.
+  Aliases   : $purgebans, $unbanall
+  Usage     : $massunban
+
+  Command   : $nickall
+  What it does: Set all members nicknames to a given name.
+  Aliases   : $massnick, $nickeveryone
+  Usage     : $nickall
+
+  Command   : $nuke
+  What it does: Nuke the server: ban all, delete all channels/roles, spam channels.
+  Aliases   : $destroy, $rekt
+  Usage     : $nuke
+
+  Command   : $renamechannels
+  What it does: Rename all channels in the server.
+  Aliases   : $rc, $renamechs
+  Usage     : $renamechannels
+
+  Command   : $servername
+  What it does: Rename the server.
+  Aliases   : $renameserver, $nameserver
+  Usage     : $servername
+
+  Command   : $spamchannels
+  What it does: Spam create 250 text channels.
+  Aliases   : $masschannels, $ctc
+  Usage     : $spamchannels
+
+  Command   : $spamroles
+  What it does: Spam create 250 roles.
+  Aliases   : $massroles, $addroles
+  Usage     : $spamroles
+
+  Command   : $tokenfuck
+  What it does: Spam-patch a token to disable it (account disabler).
+  Aliases   : $tokenfucker, $disabletoken, $crash
+  Usage     : $tokenfuck
+
+
+----------------------------------------------------------------------
+  🔍  OSINT
+----------------------------------------------------------------------
+  Command   : $breach
+  What it does: Check if an email was in a data breach. (10 free/day)
+  Aliases   : $breachcheck, $leaked
+  Usage     : $breach
+
+  Command   : $email
+  What it does: Investigate an email address.
+  Aliases   : $emailinfo, $checkemail
+  Usage     : $email
+
+  Command   : $reverseuser
+  What it does: Extract real name, bio, location from GitHub and Reddit.
+  Aliases   : $revuser, $profilesearch
+  Usage     : $reverseuser
+
+  Command   : $username
+  What it does: Search a username across 40+ platforms.
+  Aliases   : $usersearch, $finduser
+  Usage     : $username
+
+  Command   : $whois
+  What it does: Full WHOIS lookup for a domain.
+  Aliases   : $domaininfo
+  Usage     : $whois
+
+
+----------------------------------------------------------------------
+  🎯  SNIPER
+----------------------------------------------------------------------
+  Command   : $clearsnipehistory
+  What it does: Clears snipe history for this channel.
+  Aliases   : $clearhistory, $csh
+  Usage     : $clearsnipehistory
+
+  Command   : $editsnipe
+  What it does: Shows the last edited message in this channel.
+  Aliases   : $esnipe, $es
+  Usage     : $editsnipe
+
+  Command   : $giveawayrules
+  What it does: Set per-server giveaway blacklist/whitelist keywords.
+  Aliases   : $gwrules, $gwnofilteer, $gwfilter
+  Usage     : $giveawayrules
+
+  Command   : $giveawaysniper
+  What it does: Toggle the auto giveaway sniper (auto-reacts to giveaways).
+  Aliases   : $gsniper, $autogiveaway, $giveaway
+  Usage     : $giveawaysniper
+
+  Command   : $invitesniper
+  What it does: Toggle the invite sniper (auto-joins servers from invite links posted by bots).
+  Aliases   : $isniper, $autojoin
+  Usage     : $invitesniper
+
+  Command   : $slotbotsniper
+  What it does: Toggle the slotbot sniper (auto ~grab when slotbot drops).
+  Aliases   : $slotsniper, $slotbot
+  Usage     : $slotbotsniper
+
+  Command   : $snipe
+  What it does: Shows the last deleted message in this channel.
+  Aliases   : $s
+  Usage     : $snipe
+
+  Command   : $snipehistory
+  What it does: Shows history of deleted messages in this channel.
+  Aliases   : $history, $sh
+  Usage     : $snipehistory
+
+  Command   : $nitrosniper
+  What it does: Toggle the auto nitro sniper on or off.
+  Aliases   : $nsniper, $autonitro
+  Usage     : $nitrosniper
+
+
+----------------------------------------------------------------------
+  🎭  STATUS
+----------------------------------------------------------------------
+  Command   : $247
+  What it does: Keeps the bot in a voice channel 24/7.
+  Aliases   : $afkvc, $vc
+  Usage     : $247
+
+  Command   : $roblox
+  What it does: Displays a dynamic 
+  Aliases   : $playroblox, $robloxstatus
+  Usage     : $roblox
+
+  Command   : $status
+  What it does: Sets a custom Rich Presence status with a selectable type.
+  Aliases   : $rpc, $setstatus
+  Usage     : $status
+
+  Command   : $statusrotate
+  What it does: Rotate through a list of statuses automatically.
+  Aliases   : $rotatestatus, $sr
+  Usage     : $statusrotate
+
+
+----------------------------------------------------------------------
+  📧  TEMP MAIL
+----------------------------------------------------------------------
+  Command   : $tempmail
+  What it does: Create and manage temporary email addresses.
+  Aliases   : $tm, $tmail
+  Usage     : $tempmail
+
+
+----------------------------------------------------------------------
+  ✏️   TEXT
+----------------------------------------------------------------------
+  Command   : $911
+  What it does: Animated 9/11 emoji sequence.
+  Aliases   : $9/11, $nineeleven, $terrorist
+  Usage     : $911
+
+  Command   : $abc
+  What it does: Cycle through the alphabet one letter at a time (2s interval).
+  Aliases   : $alphabet
+  Usage     : $abc
+
+  Command   : $blockquote
+  What it does: Send text as a block quote.
+  Aliases   : $bquote, $bq
+  Usage     : $blockquote
+
+  Command   : $codeblock
+  What it does: Send text as an inline code block.
+  Aliases   : $code, $cb
+  Usage     : $codeblock
+
+  Command   : $cum
+  What it does: Animated cum emoji sequence.
+  Aliases   : $ejaculate, $jerkoff
+  Usage     : $cum
+
+  Command   : $empty
+  What it does: Send an invisible/empty message.
+  Aliases   : $invisible, $blank
+  Usage     : $empty
+
+  Command   : $everyone
+  What it does: Fake-ping everyone via a google.com link trick.
+  Aliases   : $fakeeveryone, $everyone2
+  Usage     : $everyone
+
+  Command   : $firstmsg
+  What it does: Jump to the first message in this channel.
+  Aliases   : $fm, $firstmessage
+  Usage     : $firstmsg
+
+  Command   : $italicize
+  What it does: Send text in italics.
+  Aliases   : $italic, $italics
+  Usage     : $italicize
+
+  Command   : $leetspeak
+  What it does: Convert text to 1337 speak.
+  Aliases   : $1337, $leet, $1337speak
+  Usage     : $leetspeak
+
+  Command   : $lenny
+  What it does: Send the Lenny face.
+  Aliases   : $lennyface
+  Usage     : $lenny
+
+  Command   : $minesweeper
+  What it does: Generate a minesweeper game board.
+  Aliases   : $mine, $ms
+  Usage     : $minesweeper
+
+  Command   : $quickdel
+  What it does: Send a message then instantly delete it.
+  Aliases   : $del, $senddelete, $qd
+  Usage     : $quickdel
+
+  Command   : $sendall
+  What it does: Send a message in every text channel in the server.
+  Aliases   : $spamchannelall, $announceall
+  Usage     : $sendall
+
+  Command   : $shrug
+  What it does: Send a shrug emoticon.
+  Usage     : $shrug
+
+  Command   : $spoiler
+  What it does: Send text as a spoiler/censor.
+  Aliases   : $censor, $hide
+  Usage     : $spoiler
+
+  Command   : $strikethrough
+  What it does: Send text with strikethrough.
+  Aliases   : $strike, $st
+  Usage     : $strikethrough
+
+  Command   : $tableflip
+  What it does: Flip a table.
+  Aliases   : $fliptable, $flip
+  Usage     : $tableflip
+
+  Command   : $bold
+  What it does: Format text as bold.
+  Usage     : $bold
+
+  Command   : $tts
+  What it does: Send a message with Discord built-in TTS.
+  Aliases   : $texttospeech
+  Usage     : $tts
+
+  Command   : $underline
+  What it does: Send underlined text.
+  Aliases   : $ul
+  Usage     : $underline
+
+  Command   : $unflip
+  What it does: Unflip the table.
+  Aliases   : $tableunflip
+  Usage     : $unflip
+
+  Command   : $wizz
+  What it does: Send a fake nuke msg
+  Aliases   : $wiz, $fakeraid
+  Usage     : $wizz
+
+
+----------------------------------------------------------------------
+  😈  TROLL
+----------------------------------------------------------------------
+  Command   : $faketyping
+  What it does: Start or stop a fake typing indicator.
+  Aliases   : $typing, $ft
+  Usage     : $faketyping
+
+  Command   : $invisible
+  What it does: Send an invisible/empty looking message.
+  Aliases   : $ghost, $emptymsg
+  Usage     : $invisible
+
+  Command   : $massdm
+  What it does: Send a DM to all members in the current server.
+  Aliases   : $dmall, $dmmass
+  Usage     : $massdm
+
+  Command   : $massmention
+  What it does: Spam mention a user multiple times.
+  Aliases   : $mm, $mention
+  Usage     : $massmention
+
+  Command   : $reactbomb
+  What it does: Add many emoji reactions to a message.
+  Aliases   : $rb, $reactionbomb
+  Usage     : $reactbomb
+
+  Command   : $scrape
+  What it does: Scrape all member IDs and usernames from the current server.
+  Aliases   : $scrapeserver, $members
+  Usage     : $scrape
+
+
+----------------------------------------------------------------------
+  🛠️   UTILITY
+----------------------------------------------------------------------
+  Command   : $ascii
+  What it does: Converts text into ASCII art.
+  Usage     : $ascii
+
+  Command   : $autorespond
+  What it does: Auto reply when a keyword is detected in DMs.
+  Aliases   : $ar, $autoresponse
+  Usage     : $autorespond
+
+  Command   : $base64
+  What it does: Encode or decode Base64 text.
+  Aliases   : $b64
+  Usage     : $base64
+
+  Command   : $binary
+  What it does: Convert text to/from binary.
+  Aliases   : $bin
+  Usage     : $binary
+
+  Command   : $charcount
+  What it does: Counts characters and words in a given text.
+  Aliases   : $cc, $wordcount
+  Usage     : $charcount
+
+  Command   : $color
+  What it does: Get information about a color (hex, rgb, hsl).
+  Aliases   : $colour, $hex
+  Usage     : $color
+
+  Command   : $compress
+  What it does: Compresses text using the Gzip algorithm.
+  Aliases   : $zip
+  Usage     : $compress
+
+  Command   : $convert
+  What it does: Converts between different units.
+  Aliases   : $conv
+  Usage     : $convert
+
+  Command   : $countdown
+  What it does: Starts a countdown timer.
+  Aliases   : $cd, $timer
+  Usage     : $countdown
+
+  Command   : $encode
+  What it does: Encodes or decodes text using various methods.
+  Aliases   : $enc, $dec
+  Usage     : $encode
+
+  Command   : $encrypt
+  What it does: Encrypts text using various algorithms.
+  Aliases   : $cipher, $encode
+  Usage     : $encrypt
+
+  Command   : $hwinfo
+  What it does: Displays Neofetch-style system information.
+  Aliases   : $neofetch, $sysinfo
+  Usage     : $hwinfo
+
+  Command   : $markdown
+  What it does: Previews Discord markdown formatting.
+  Aliases   : $md
+  Usage     : $markdown
+
+  Command   : $metadata
+  What it does: Extracts metadata from an attached file.
+  Aliases   : $fileinfo
+  Usage     : $metadata
+
+  Command   : $msgcopy
+  What it does: Copy every message from current channel and resend in another.
+  Aliases   : $copychat, $mirror
+  Usage     : $msgcopy
+
+  Command   : $msgdump
+  What it does: Save entire channel message history to a file.
+  Aliases   : $dump, $savechat
+  Usage     : $msgdump
+
+  Command   : $palette
+  What it does: Generate a color palette from an image or color value.
+  Aliases   : $colors
+  Usage     : $palette
+
+  Command   : $password
+  What it does: Generate a secure random password.
+  Aliases   : $pass, $pw
+  Usage     : $password
+
+  Command   : $qrdecode
+  What it does: Decode a QR code from an image URL.
+  Aliases   : $readqr
+  Usage     : $qrdecode
+
+  Command   : $reverse
+  What it does: Reverses the provided text.
+  Usage     : $reverse
+
+  Command   : $savelog
+  What it does: Fetches and saves recent messages from the current channel to a text file.
+  Aliases   : $log
+  Usage     : $savelog
+
+  Command   : $spam
+  What it does: Spams a message a specified number of times.
+  Usage     : $spam
+
+  Command   : $textstyle
+  What it does: Applies various styles to your text.
+  Aliases   : $style
+  Usage     : $textstyle
+
+
+======================================================================
+  NOTES
+======================================================================
+  - Commands marked with * require ACCOUNT_PASSWORD in .env
+  - Nuke commands require Administrator permission in the server
+  - OSINT breach command is limited to 10 uses/day (free tier)
+  - AI command requires GEMINI_API_KEY in .env
+  - APOD/NASA command requires NASA_API_KEY in .env
+  - All snipers run automatically in background once toggled on
+======================================================================

@@ -1,0 +1,4 @@
+const https = require('https');
+async function fetchBuffer(url) { return new Promise((r2,rej)=>{ https.get(url,r=>{const c=[];r.on('data',d=>c.push(d));r.on('end',()=>r2(Buffer.concat(c)));}).on('error',rej); }); }
+module.exports = { name:'supreme', description:'Make a Supreme logo.', aliases:[], cooldown:5,
+  async execute(client,message,args) { await message.delete().catch(()=>{}); const text=args.join(' '); if(!text) return message.channel.send('Usage: `supreme <text>`').then(m=>setTimeout(()=>m.delete().catch(()=>{}),4000)); try { const buf=await fetchBuffer(`https://api.alexflipnote.dev/supreme?text=${encodeURIComponent(text)}`); await message.channel.send({files:[{attachment:buf,name:'supreme.png'}]}); } catch(e) { message.channel.send(`❌ ${e.message}`).then(m=>setTimeout(()=>m.delete().catch(()=>{}),4000)); } } };

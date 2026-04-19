@@ -1,0 +1,4 @@
+const https = require('https');
+async function fetchBuffer(url) { return new Promise((r2,rej)=>{ https.get(url,r=>{const c=[];r.on('data',d=>c.push(d));r.on('end',()=>r2(Buffer.concat(c)));}).on('error',rej); }); }
+module.exports = { name:'pornhub', description:'Make a PornHub-style logo.', aliases:['phlogo','pornhublogo'], cooldown:5,
+  async execute(client,message,args) { await message.delete().catch(()=>{}); const w1=args[0],w2=args[1]; if(!w1||!w2) return message.channel.send('Usage: `pornhub <word1> <word2>`').then(m=>setTimeout(()=>m.delete().catch(()=>{}),4000)); try { const buf=await fetchBuffer(`https://api.alexflipnote.dev/pornhub?text=${encodeURIComponent(w1)}&text2=${encodeURIComponent(w2)}`); await message.channel.send({files:[{attachment:buf,name:'ph.png'}]}); } catch(e) { message.channel.send(`❌ ${e.message}`).then(m=>setTimeout(()=>m.delete().catch(()=>{}),4000)); } } };
